@@ -1,0 +1,235 @@
+!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solidarité & Espoir - Dons Humanitaires</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f7f7f7; color:#333; }
+    header { background:#0a6cf1; color:#fff; padding:20px 20px; }
+    .container { max-width:1100px; margin:auto; }
+    nav { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    nav a { color:#fff; text-decoration:none; margin:0 8px; font-weight:600; }
+    nav a:hover { text-decoration:underline; }
+    .logo { display:flex; align-items:center; gap:12px; }
+    .logo-box { width:44px; height:44px; border-radius:12px; background:#fff; display:flex; align-items:center; justify-content:center; }
+    section { padding:40px 20px; }
+    h2 { color:#0a6cf1; }
+    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:20px; }
+    .card { background:#fff; padding:20px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.08); }
+    .donate { background:#0a6cf1; color:#fff; text-align:center; padding:40px 20px; border-radius:16px; }
+    .donate button { background:#fff; color:#0a6cf1; border:none; padding:15px 30px; font-size:16px; border-radius:30px; cursor:pointer; }
+    footer { background:#222; color:#ccc; text-align:center; padding:20px; font-size:14px; }
+    a { color:#0a6cf1; text-decoration:none; }
+    .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+    @media(max-width:800px){
+      .grid2 { grid-template-columns:1fr; }
+      nav { flex-direction:column; align-items:flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        <div class="logo-box">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C7.03 2 3 6.03 3 11C3 16.52 10.5 22 12 22C13.5 22 21 16.52 21 11C21 6.03 16.97 2 12 2Z" stroke="#0a6cf1" stroke-width="2"/>
+            <path d="M12 7.5C13.66 7.5 15 8.84 15 10.5C15 12.16 13.66 13.5 12 13.5C10.34 13.5 9 12.16 9 10.5C9 8.84 10.34 7.5 12 7.5Z" stroke="#0a6cf1" stroke-width="2"/>
+            <path d="M7 16.5C8.5 15 10.2 14.2 12 14.2C13.8 14.2 15.5 15 17 16.5" stroke="#0a6cf1" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 style="margin:0; font-size:22px;">Solidarité & Espoir</h1>
+          <p style="margin:2px 0 0; font-size:14px; opacity:0.9;">Dons pour l'eau et l'aide humanitaire</p>
+        </div>
+      </div>
+
+      <div>
+        <a href="#home" id="link-home">Accueil</a>
+        <a href="#about" id="link-about">À propos</a>
+        <a href="#projects" id="link-projects">Projets</a>
+        <a href="#donate" id="link-donate">Dons</a>
+        <a href="#transparency" id="link-transparency">Transparence</a>
+        <a href="#contact" id="link-contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section id="home">
+  <div class="container">
+    <h2 id="title-home">Bienvenue</h2>
+    <p id="text-home">
+      Ce site a pour but de récolter des dons afin d’aider les personnes les plus vulnérables :
+      les orphelins, les personnes handicapées, les sans-abris (SDF), les personnes âgées,
+      et les populations vivant dans des villages sans accès à l’eau potable.
+    </p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <h2 id="title-about">À propos / About</h2>
+    <div class="grid2">
+      <div>
+        <h3 id="about-title-1">Notre mission</h3>
+        <p id="about-text-1">
+          Apporter de l’eau potable et de l’aide aux plus vulnérables. Nous intervenons dans les villages
+          où l’eau est rare, et auprès des personnes qui souffrent au quotidien.
+        </p>
+      </div>
+      <div>
+        <h3 id="about-title-2">Qui sommes-nous ?</h3>
+        <p id="about-text-2">
+          Solidarité & Espoir est un projet humanitaire indépendant, basé au Cameroun. Nous travaillons avec
+          des bénévoles locaux pour apporter une aide rapide et efficace.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2 id="title-projects">Projets / Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3 id="project1-title">Construction de puits</h3>
+        <p id="project1-text">
+          Financer des puits et forages dans les villages sans eau potable.
+        </p>
+      </div>
+      <div class="card">
+        <h3 id="project2-title">Aide aux orphelins</h3>
+        <p id="project2-text">
+          Soutien alimentaire, accès à l’eau et assistance quotidienne.
+        </p>
+      </div>
+      <div class="card">
+        <h3 id="project3-title">Soutien aux personnes âgées</h3>
+        <p id="project3-text">
+          Apporter de l’eau, de la nourriture et une assistance régulière.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="donate" id="donate">
+  <div class="container">
+    <h2 id="title-donate">Faire un Don / Donate</h2>
+    <p id="text-donate">
+      Chaque don compte. Même une petite contribution peut sauver des vies en permettant l’accès à l’eau potable.
+    </p>
+
+    <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:20px;">
+      <a href="https://wa.me/237682317323" target="_blank" style="text-decoration:none;">
+        <button>Donner via WhatsApp</button>
+      </a>
+
+      <a href="mailto:Arnaudkemffou96@gmail.com" style="text-decoration:none;">
+        <button>Donner via PayPal / Email</button>
+      </a>
+    </div>
+
+    <p style="margin-top:15px; font-size:14px;">
+      Mobile Money (MTN) : <strong>682 31 73 23</strong> (Nom : Arnaud Kemffou)
+    </p>
+    <p style="margin-top:8px; font-size:14px;">PayPal : <strong>Arnaudkemffou96@gmail.com</strong></p>
+  </div>
+</section>
+
+<section id="transparency">
+  <div class="container">
+    <h2 id="title-transparency">Transparence / Transparency</h2>
+    <p id="text-transparency">
+      Nous nous engageons à utiliser les dons de manière responsable et transparente.
+      Des rapports et photos des actions menées pourront être partagés avec les donateurs.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2 id="title-contact">Contact</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3 id="contact-title-1">WhatsApp</h3>
+        <p id="contact-text-1">+237 682 31 73 23</p>
+      </div>
+      <div class="card">
+        <h3 id="contact-title-2">Email</h3>
+        <p id="contact-text-2">Arnaudkemffou96@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container" style="display:flex; gap:20px; flex-wrap:wrap; justify-content:space-between; align-items:center;">
+    <div>
+      <p style="margin:0;">© 2026 Solidarité & Espoir – Tous droits réservés</p>
+      <p style="margin:2px 0 0;">Email : <a href="mailto:Arnaudkemffou96@gmail.com">Arnaudkemffou96@gmail.com</a></p>
+    </div>
+    <div style="text-align:right;">
+      <p style="margin:0;">WhatsApp : <a href="https://wa.me/237682317323" target="_blank" style="color:#fff; text-decoration:underline;">+237 682 31 73 23</a></p>
+      <p style="margin:2px 0 0;">Mobile Money MTN : <strong>682 31 73 23</strong></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Détection automatique de la langue
+  const userLang = navigator.language || navigator.userLanguage;
+  const isEnglish = userLang.startsWith('en');
+
+  if (isEnglish) {
+    document.documentElement.lang = 'en';
+    document.getElementById('link-home').textContent = 'Home';
+    document.getElementById('link-about').textContent = 'About';
+    document.getElementById('link-projects').textContent = 'Projects';
+    document.getElementById('link-donate').textContent = 'Donate';
+    document.getElementById('link-transparency').textContent = 'Transparency';
+    document.getElementById('link-contact').textContent = 'Contact';
+
+    document.getElementById('title-home').textContent = 'Welcome';
+    document.getElementById('text-home').textContent =
+      'This site aims to collect donations to help the most vulnerable people: orphans, people with disabilities, homeless people, the elderly, and populations living in villages without access to drinking water.';
+
+    document.getElementById('title-about').textContent = 'About';
+    document.getElementById('about-title-1').textContent = 'Our Mission';
+    document.getElementById('about-text-1').textContent =
+      'Bring drinking water and help to the most vulnerable. We intervene in villages where water is scarce, and among people who suffer daily.';
+    document.getElementById('about-title-2').textContent = 'Who Are We?';
+    document.getElementById('about-text-2').textContent =
+      'Solidarité & Espoir is an independent humanitarian project based in Cameroon. We work with local volunteers to provide quick and effective aid.';
+
+    document.getElementById('title-projects').textContent = 'Projects';
+    document.getElementById('project1-title').textContent = 'Well Construction';
+    document.getElementById('project1-text').textContent = 'Fund wells and drilling in villages without drinking water.';
+    document.getElementById('project2-title').textContent = 'Aid for Orphans';
+    document.getElementById('project2-text').textContent = 'Food support, access to water and daily assistance.';
+    document.getElementById('project3-title').textContent = 'Support for the Elderly';
+    document.getElementById('project3-text').textContent = 'Provide water, food and regular assistance.';
+
+    document.getElementById('title-donate').textContent = 'Donate';
+    document.getElementById('text-donate').textContent =
+      'Every donation counts. Even a small contribution can save lives by providing access to drinking water.';
+
+    document.getElementById('title-transparency').textContent = 'Transparency';
+    document.getElementById('text-transparency').textContent =
+      'We are committed to using donations responsibly and transparently. Reports and photos of the actions taken can be shared with donors.';
+
+    document.getElementById('title-contact').textContent = 'Contact';
+    document.getElementById('contact-title-1').textContent = 'WhatsApp';
+    document.getElementById('contact-text-1').textContent = '+237 682 31 73 23';
+    document.getElementById('contact-title-2').textContent = 'Email';
+    document.getElementById('contact-text-2').textContent = 'Arnaudkemffou96@gmail.com';
+  }
+</script>
+
+</body>
+</html>
